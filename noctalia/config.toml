@@ -1,0 +1,328 @@
+[accessibility]
+ui_scale = 1.250000011175871
+
+[bar]
+order = [ "main" ]
+
+    [bar.main]
+    background_opacity = 0.0
+    border_width = 0
+    capsule = true
+    capsule_border = "#ffffff40"
+    capsule_border_width = 0.0
+    capsule_fill = "surface_container"
+    capsule_opacity = 0.58
+    capsule_padding = 8
+    capsule_thickness = 0.8
+    center = [ "clock" ]
+    color = "on_surface_variant"
+    compositor_blur = true
+    concave_edge_corners = false
+    contact_shadow = true
+    enabled = true
+    end = [ "group:system", "session" ]
+    font_family = "Space Grotesk"
+    font_scale = 1.2499999795109034
+    font_weight = 1000
+    hover_highlight = false
+    icon_color = "error"
+    margin_edge = 6
+    margin_ends = 2
+    padding = 18
+    position = "top"
+    radius = 18
+    reserve_space = true
+    scale = 1.15
+    shadow = true
+    show_tooltip = false
+    start = [ "launcher", "group:g1", "media" ]
+    thickness = 47
+    widget_spacing = 10
+
+        [[bar.main.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "secondary_container"
+        border_width = 0.0
+        enabled = true
+        fill = "shadow"
+        foreground = "#FF80F5"
+        id = "system"
+        members = [ "ram", "cpu", "gpu", "volume", "brightness", "bluetooth", "clipboard", "notifications", "battery" ]
+        opacity = 0.5799999833106995
+        padding = 6.0
+        radius = 8.0
+        widget_spacing = 8
+
+        [[bar.main.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "hover"
+        border_width = 0.0
+        enabled = true
+        fill = "shadow"
+        foreground = "shadow"
+        id = "g1"
+        members = [ "control-center", "workspaces" ]
+        opacity = 0.5799999833106995
+        padding = 8.0
+
+[control_center]
+width = 850
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+[dock]
+concave_edge_corners = false
+icon_size = 26
+launcher_icon = "ghost-2-filled"
+launcher_position = "start"
+radius = 12
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 807.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[osd]
+scale = 1.1000000089406967
+
+[shell]
+corner_radius_scale = 0.9000000134110451
+font_family = "Space Grotesk"
+
+    [shell.animation]
+    speed = 1.25
+
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.panel]
+    borders = false
+    control_center_placement = "floating"
+    control_center_position = "center"
+    session_placement = "floating"
+    session_position = "center"
+    transparency_mode = "soft"
+    wallpaper_placement = "floating"
+
+    [shell.session]
+    show_shortcuts = false
+
+        [[shell.session.actions]]
+        action = "lock"
+        countdown_seconds = 0.0
+        enabled = false
+        shortcut = "1"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "logout"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "2"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "lock_and_suspend"
+        countdown_seconds = 0.0
+        enabled = false
+        shortcut = "3"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "reboot"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "4"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "shutdown"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "5"
+        variant = "destructive"
+
+    [shell.shadow]
+    alpha = 0.75
+
+[theme]
+builtin = "Noctalia"
+community_palette = "Oxocarbon"
+custom_palette = "NoctaliaPink"
+source = "custom"
+wallpaper_scheme = "vibrant"
+
+[wallpaper]
+directory = "/home/rahmanragib/Wallpaper"
+
+    [wallpaper.default]
+    path = "/home/rahmanragib/Wallpaper/ALLqk82.png"
+
+    [wallpaper.last]
+    path = "/home/rahmanragib/Wallpaper/ALLqk82.png"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/rahmanragib/Wallpaper/ALLqk82.png"
+
+[widget.battery]
+capsule_border_width = 0.0
+capsule_fill = "on_surface"
+color = "#FF80F5"
+display_mode = "graphic"
+font_family = "Space Grotesk"
+font_scale = 0.71
+font_weight = 1000
+icon_color = "#FF80F5"
+scale = 1.3
+
+[widget.clock]
+capsule_border = "secondary_container"
+capsule_border_width = 0.0
+capsule_fill = "shadow"
+capsule_foreground = "tertiary"
+capsule_padding = 14
+capsule_radius = 6
+color = "#FF80F5"
+format = "{:%H:%M, %D}"
+icon_color = "scrim"
+show_glyph = false
+
+[widget.control-center]
+capsule = true
+capsule_border = "secondary_container"
+capsule_border_width = 1.0
+capsule_fill = "secondary_container"
+capsule_padding = 14
+capsule_radius = 20
+color = "tertiary"
+font_scale = 1.02
+glyph = "circuit-resistor"
+icon_color = "#DD00FF"
+scale = 1.4000000000000001
+
+[widget.cpu]
+custom_label = "CPU "
+show_glyph = false
+stat = "cpu_temp"
+type = "sysmon"
+visualization = "gauge"
+
+[widget.gpu]
+custom_label = "GPU "
+show_glyph = false
+stat = "gpu_temp"
+type = "sysmon"
+visualization = "none"
+
+[widget.launcher]
+capsule = true
+capsule_border = "shadow"
+capsule_border_width = 0.0
+capsule_fill = "shadow"
+capsule_foreground = "shadow"
+capsule_opacity = 0.58
+capsule_padding = 13
+capsule_radius = 20
+color = "shadow"
+custom_image = ""
+custom_image_colorize = true
+font_scale = 1.17
+glyph = "noctalia"
+icon_color = "#DD00FF"
+scale = 1.15
+
+[widget.media]
+art_size = 12
+capsule = false
+capsule_border = "secondary_container"
+capsule_border_width = 1.5
+capsule_fill = "on_primary"
+capsule_foreground = "tertiary"
+capsule_padding = 15
+color = "on_surface"
+font_family = "Doto"
+font_scale = 0.99
+font_weight = 1000
+hide_album_art = true
+icon_color = "on_surface"
+max_length = 203
+min_length = 83
+scale = 0.9000000000000001
+show_tooltip = false
+title_scroll = "while_playing"
+
+[widget.session]
+capsule_border = "error_container"
+capsule_fill = "#FF0000"
+capsule_foreground = "#FF0000"
+capsule_opacity = 0.99
+capsule_padding = 10
+capsule_radius = 25
+color = "#6C0113"
+font_scale = 1.58
+icon_color = "scrim"
+scale = 1.2
+
+[widget.workspaces]
+active_pill_size = 1.5
+capsule_border = "secondary_container"
+capsule_border_width = 0.0
+capsule_fill = "shadow"
+capsule_foreground = "#FF80F5"
+capsule_opacity = 0.66
+capsule_padding = 18
+capsule_radius = 20
+color = "#FF80F5"
+empty_color = "#FF80F5"
+focused_color = "#FF80F5"
+focused_output_only = true
+icon_color = "#FF80F5"
+occupied_color = "#FF80F5"
+style = "minimal"
+urgent_color = "#FF80F5"

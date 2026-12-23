@@ -1,0 +1,7 @@
+[sddm]
+theme = "material-you"
+
+[themes.material-you]
+font_text = "Space Grotesk"
+font_clock = "Doto"
+variant = "dark"

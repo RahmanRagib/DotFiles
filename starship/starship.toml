@@ -1,0 +1,124 @@
+# Two-line prompt: info and time on line 1, input alone on line 2.
+# Change colors: edit the `palette` line below (arch, vif, terminal, nord, mocha).
+# Change icon: replace the glyph in the `format` line.
+"$schema" = 'https://starship.rs/config-schema.json'
+palette = "arch"
+
+format = """
+[ ](muted)[  ](bold cup)$directory\
+$git_branch$git_commit$git_state$git_status\
+$kubernetes$docker_context$package$golang$java$lua$nodejs$php$python$ruby$rust$terraform\
+$aws$gcloud$azure\
+$cmd_duration$status$time
+[ ](muted)$character"""
+
+# ───────────── Palettes ─────────────
+
+# Arch Linux: logo blue, off-white and slate grey
+[palettes.arch]
+cup = "#1793d1"
+dir = "#4db8ec"
+prompt = "#1793d1"
+git = "#9fd8f7"
+lang = "#e6edf3"
+venv = "#6fd0e8"
+muted = "#5c6773"
+
+# Saturated colors, independent of terminal theme
+[palettes.vif]
+cup = "#ffb86c"
+dir = "#61afef"
+prompt = "#50fa7b"
+git = "#c678dd"
+lang = "#f1fa8c"
+venv = "#8be9fd"
+muted = "#7f849c"
+
+# ANSI colors: follow the terminal theme
+[palettes.terminal]
+cup = "purple"
+dir = "blue"
+prompt = "green"
+git = "purple"
+lang = "yellow"
+venv = "cyan"
+muted = "bright-black"
+
+[palettes.nord]
+cup = "#88c0d0"
+dir = "#81a1c1"
+prompt = "#a3be8c"
+git = "#b48ead"
+lang = "#ebcb8b"
+venv = "#8fbcbb"
+muted = "#4c566a"
+
+[palettes.mocha]
+cup = "#cba6f7"
+dir = "#89b4fa"
+prompt = "#a6e3a1"
+git = "#f5c2e7"
+lang = "#f9e2af"
+venv = "#94e2d5"
+muted = "#6c7086"
+
+# ───────────── Modules ─────────────
+
+[directory]
+home_symbol = " "
+style = "bold dir"
+read_only = " 󰌾"
+repo_root_style = "bold dir"
+before_repo_root_style = "bold dir"
+
+[character]
+success_symbol = "[ \uedfb](bold prompt)"
+error_symbol = "[ \uedfb](bold red)"
+format = "$symbol "
+
+[python]
+symbol = "\ue235 "
+style = "lang"
+format = '[${symbol}${pyenv_prefix}(${version} )]($style)([\(󰆧 $virtualenv\)](bold venv) )'
+
+[time]
+disabled = false
+format = '[ $time]($style) '
+time_format = "%R"
+style = "muted"
+
+[cmd_duration]
+format = '[󰔛 $duration]($style) '
+style = "lang"
+
+[git_branch]
+symbol = "\uf418"
+format = '[$symbol $branch ]($style)'
+style = "bold git"
+
+[git_status]
+format = '[($all_status$ahead_behind )]($style)'
+ahead = '⇡${count}'
+diverged = '⇕⇡${ahead_count}⇣${behind_count}'
+behind = '⇣${count}'
+
+[terraform]
+symbol = "󱁢 "
+format = '[${symbol}${terraform_prefix}($version )]($style)'
+
+[rust]
+symbol = "\ue7a8 "
+[golang]
+symbol = "\ue627 "
+[nodejs]
+symbol = "\ue718 "
+[java]
+symbol = "\ue256 "
+[package]
+symbol = "󰏗 "
+[docker_context]
+symbol = "\uf308 "
+[kubernetes]
+symbol = "󱃾 "
+[aws]
+symbol = "\ue33d "

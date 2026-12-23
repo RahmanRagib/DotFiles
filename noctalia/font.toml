@@ -1,0 +1,9 @@
+# Noctalia font override (kept separate from config.toml so edits there don't drop it).
+# Loaded alphabetically after config.toml, so these values win.
+
+[shell]
+font_family = "Space Grotesk"   # default UI font: bar, panels, launcher, control center
+
+[bar.main]
+font_family = "Doto"            # bar text explicitly
+font_weight = 600               # semibold in Doto's variable wght axis

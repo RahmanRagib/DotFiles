@@ -1,0 +1,1210 @@
+schema_version = 2
+artboardNamesHidden = false
+recentColors = []
+shortcutSet = ""
+useLegacyChannelShortcuts = false
+useLegacyUndoShortcuts = false
+userDictionary = []
+groupTools = ["Hand", "ObjectSelection", "Pen", "PathSelection", "Move", "Zoom", "CloneStamp", "Eraser", "HistoryBrush"]
+selectedTool = "Hand"
+
+[actions]
+createSingleHistoryState = true
+pauseSeconds = 1
+performance = "accelerated"
+
+[alternateShortcuts]
+
+[colorSettings]
+askOnMismatch = true
+askOnMissing = false
+askOnPaste = true
+blendTextGamma = 1.4500000476837158
+blendTextGammaOn = true
+bpc = true
+dither = true
+intent = "relative"
+monitorProfile = "auto"
+policyCmyk = "preserve"
+policyGray = "preserve"
+policyRgb = "preserve"
+preset = "Custom"
+spotDotGain = 20.0
+workingCmyk = "coated-cmyk"
+workingGray = "dot-gain-20-compat"
+workingRgb = "srgb"
+
+[cursors]
+brushLeashColor = "#ff4aff"
+brushPreviewColor = "#ff0000"
+brushTipOutline = "bold"
+noCursorWhilePainting = false
+other = "standard"
+painting = "normalTip"
+showBrushLeashWhileSmoothing = false
+showCrosshairInBrushTip = false
+showOnlyCrosshairWhilePainting = false
+
+[dialogs]
+
+[dialogs."edit.contentAwareFill.workspace"]
+
+[enhancedControls]
+rotateViewWithTrackpad = false
+scrubbySliderAcceleration = true
+touchGestures = true
+zoomWithTrackpadPinch = true
+
+[export]
+convertToSrgb = true
+jpegQuality = 85
+lastFolder = ""
+metadata = "copyright"
+quickExportFormat = "png"
+quickExportLocation = "ask"
+webpLossless = true
+webpQuality = 85
+
+[fileHandling]
+askBeforeSavingLayeredTiff = true
+autosave = true
+autosaveMinutes = 10
+doNotAppendCopy = false
+exrAcesCg = false
+ignoreExifProfileTag = false
+imagePreviews = "always"
+lowercaseExtension = true
+lutFolder = ""
+maximizePsdCompatibility = "always"
+pcraftFullComposite = false
+pdfDpi = 300.0
+pdfFirstPage = 0
+pdfLastPage = 0
+rasterizeSvgGroupsDeeperThan = 100
+recentFileCount = 20
+recentFiles = ["/home/rahmanragib/Topographic Wallpaper.jpg", "/home/rahmanragib/Wallpaper/ALLqk82.png", "/home/rahmanragib/2026-12-22-194524_hyprshot.png"]
+recoverOnLaunch = true
+saveInBackground = true
+
+[general]
+alwaysCreateSmartObjectsWhenPlacing = true
+animatedZoom = true
+autoShowHomeScreen = true
+automaticallyCheckUpdates = true
+beepWhenDone = false
+colorPicker = "adobe"
+exportClipboard = true
+imageInterpolation = "bicubicAutomatic"
+resizeImageDuringPlace = true
+skipTransformWhenPlacing = false
+useLegacyFreeTransform = false
+zoomResizesWindows = false
+zoomWithScrollWheel = false
+
+[guidesGridAndSlices]
+artboardGuideColor = "#4a84ff"
+artboardGuideStyle = "lines"
+gridColor = "#8c8c8c"
+gridStyle = "lines"
+gridUnit = "inches"
+gridlineEvery = 1.0
+guideColor = "#4affff"
+guideStyle = "lines"
+inactiveArtboardGuideColor = "#4a84ff"
+inactiveArtboardGuideStyle = "dashedLines"
+showInactiveArtboardGuides = false
+showSliceNumbers = true
+sliceColor = "#38b5ff"
+smartGuideColor = "#ff00ff"
+subdivisions = 4
+
+[historyLog]
+destination = "metadata"
+detail = "concise"
+enabled = false
+filePath = ""
+
+[historyOptions]
+allowNonLinearHistory = false
+automaticallyCreateFirstSnapshot = true
+automaticallyCreateNewSnapshotWhenSaving = false
+makeLayerVisibilityChangesUndoable = true
+showNewSnapshotDialogByDefault = false
+
+[integrations]
+allowAgentControl = true
+connectAgents = false
+controlPort = 0
+readRoot = ""
+whenAppClosed = "launch"
+writeRoot = ""
+
+[interface]
+appearanceMode = "dark"
+canvasBorder = "dropShadow"
+canvasColor = "default"
+canvasCustomColor = "#282828"
+clipThumbnailsToLayerBounds = false
+darkTheme = "craft.artcraft"
+density = "compact"
+dynamicColorSliders = true
+favoriteThemes = []
+language = "auto"
+lightTheme = "craft.pro"
+notificationAutoHide = true
+notificationDurationSeconds = 6
+showBoundingBoxWhenDraggingLayer = false
+showCanvasDots = true
+showChannelsInColor = false
+showFileNameInTitle = true
+showHomeRecentFiles = true
+showMenuColors = true
+showTooltips = true
+systemTitleBar = false
+uiFontSize = "small"
+uiScale = "auto"
+
+[layerMaskOverlay]
+color = "#ff0000"
+opacity = 50.0
+
+[menus]
+hidden = []
+
+[menus.colors]
+
+[performance]
+cacheLevels = 4
+cacheTileSize = 8192
+effectCacheMb = 768
+gpuAdapter = ""
+gpuBackend = "auto"
+gpuMemoryMb = 0
+historyStates = 50
+legacyCompositing = false
+linuxDisplayServer = "auto"
+lowLatencyDrawing = false
+lowResolutionPreviews = true
+memoryUsageMb = 8192
+memoryUsagePercent = 70
+useGpu = true
+
+[plugIns]
+additionalPluginsFolder = ""
+allowScriptsToConnect = false
+generatorEnabled = false
+showExtensionPanels = true
+useAdditionalPluginsFolder = false
+
+[presets]
+contours = []
+curves_presets = []
+custom_shapes = []
+documents = []
+export_presets = []
+recent_documents = []
+
+[presets.gradient]
+name = "Foreground to Background"
+opacity = []
+stops = [[0.0, "foreground"], [1.0, "background"]]
+
+[presets.layer_defaults]
+
+[rawDefaults]
+applyAutoTone = false
+bitDepth = "16"
+colorSpace = "displayP3"
+demosaic = "ahd"
+ignoreXmpSidecars = false
+openAsSmartObject = false
+openInCameraRaw = true
+resolution = 300
+sharpenAmount = "standard"
+sharpenFor = "none"
+workflowPreset = ""
+workflowPresets = []
+writeXmpSidecars = true
+
+[saveFormats]
+disabled = []
+enabled = ["psd", "psb", "pcraft", "iff", "bmp", "cin", "dds", "dpx", "fits", "gif", "ico", "jpg", "jxl", "pnm", "exr", "ora", "pdf", "png", "hdr", "tga", "tif", "webp"]
+
+[scratchDisks]
+disks = [{ enabled = true, path = "(system temp)" }]
+sizeLimitMb = 0
+
+[scriptEvents]
+bindings = []
+enabled = false
+
+[sections]
+
+[shortcutSets]
+
+[shortcuts]
+
+[toolColors]
+
+[toolColors.picks]
+
+[toolColors.selections]
+
+[toolColors.selections.background]
+color = [1.0, 1.0, 1.0, 1.0]
+
+[toolColors.selections.background.inks]
+3f800000-3f800000-3f800000 = []
+
+[toolColors.selections.foreground]
+color = [0.0, 0.0, 0.0, 1.0]
+
+[toolColors.selections.foreground.inks]
+00000000-00000000-00000000 = []
+
+[toolColors.selections.maskBackground]
+color = [0.0, 0.0, 0.0, 1.0]
+
+[toolColors.selections.maskBackground.inks]
+00000000-00000000-00000000 = []
+
+[toolColors.selections.maskForeground]
+color = [1.0, 1.0, 1.0, 1.0]
+
+[toolColors.selections.maskForeground.inks]
+3f800000-3f800000-3f800000 = []
+
+[toolbar]
+hidden = []
+showColors = true
+showMore = true
+showQuickMask = true
+showScreenMode = true
+
+[tools]
+bundleNudges = true
+disableBrushOpacityOnHud = false
+doubleClickLayerMaskLaunchesSelectAndMask = true
+enableFlickPanning = true
+eraseWithBrushTipOnStylusEraser = false
+nudgeBundlePauseMs = 5000
+overscroll = true
+pressureCurve = [[0.0, 0.0], [1.0, 1.0]]
+rightClickWithPaintingTools = "brushPicker"
+showHighlightOnRollover = true
+showReferencePoint = false
+showTooltips = true
+showTransformationValues = true
+snapVectorToolsAndTransformsToPixelGrid = true
+tabletInput = "windowsInk"
+useShiftKeyForToolSwitch = true
+useTabletPressure = true
+varyRoundBrushHardnessOnHud = true
+zoomClickedPointToCenter = false
+
+[transparencyAndGamut]
+customDark = "#cccccc"
+customLight = "#ffffff"
+gamutWarningColor = "#808080"
+gamutWarningOpacity = 100
+gridColors = "light"
+gridSize = "medium"
+
+[type]
+favoriteFonts = []
+fillNewTypeLayersWithPlaceholder = true
+fontPreview = "medium"
+missingGlyphProtection = true
+recentFonts = 10
+showFontNamesInEnglish = true
+smartQuotes = true
+textEngine = "worldReady"
+useEscToCommit = true
+
+[unitsAndRulers]
+columnWidth = 180.0
+gutter = 12.0
+pointSize = "postScript"
+printResolution = 300.0
+rulers = "pixels"
+screenResolution = 72.0
+showRulers = false
+typeUnits = "points"
+
+[workspace]
+autoCollapseIconPanels = false
+autoShowHiddenPanels = true
+enableFloatingDocumentWindowDocking = true
+enableNarrowOptionsBar = false
+largeTabs = false
+openDocumentsAsTabs = true
+rememberWorkspaceChanges = true
+
+[workspaceExtras]
+
+[lastBrush]
+
+[lastBrush.brush]
+aliased = false
+angle = 0.0
+background = [1.0, 1.0, 1.0, 1.0]
+behind = false
+buildUp = false
+buildUpRate = 10.0
+color = [0.0, 0.0, 0.0, 1.0]
+erase = false
+flipX = false
+flipY = false
+flow = 1.0
+hardness = 0.0
+mode = "Normal"
+noise = false
+opacity = 1.0
+pressureOpacity = false
+pressureSize = false
+protectTexture = false
+roundness = 1.0
+seed = 0
+size = 21.0
+spacing = 0.25
+spacingEnabled = true
+tip = "round"
+wetEdges = false
+
+[lastBrush.brush.colorDynamics]
+brightnessJitter = 0.0
+enabled = false
+hueJitter = 0.0
+perTip = true
+purity = 0.0
+saturationJitter = 0.0
+
+[lastBrush.brush.colorDynamics.fgBg]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.dualBrush]
+angle = 0.0
+bothAxes = false
+count = 1
+enabled = false
+flip = false
+hardness = 1.0
+mode = "multiply"
+roundness = 1.0
+scatter = 0.0
+size = 20.0
+spacing = 0.25
+tip = "round"
+
+[lastBrush.brush.locks]
+buildUp = false
+colorDynamics = false
+dualBrush = false
+noise = false
+pose = false
+protectTexture = false
+scattering = false
+shapeDynamics = false
+smoothing = false
+texture = false
+transfer = false
+wetEdges = false
+
+[lastBrush.brush.mixer]
+cleanAfterStroke = true
+flow = 1.0
+load = 0.5
+loadAfterStroke = true
+mix = 0.5
+sampleAllLayers = false
+solidColorsOnly = false
+wet = 0.5
+
+[lastBrush.brush.pose]
+enabled = false
+overridePressure = false
+overrideRotation = false
+overrideTilt = false
+overrideTiltX = false
+overrideTiltY = false
+pressure = 1.0
+rotation = 0.0
+tiltX = 0.0
+tiltY = 0.0
+
+[lastBrush.brush.scattering]
+bothAxes = false
+count = 1
+enabled = false
+
+[lastBrush.brush.scattering.countJitter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.scattering.scatter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.shapeDynamics]
+brushProjection = false
+enabled = false
+flipXJitter = false
+flipYJitter = false
+tiltScale = 0.0
+
+[lastBrush.brush.shapeDynamics.angle]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.shapeDynamics.roundness]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.shapeDynamics.size]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.smoothing]
+adjustForZoom = true
+amount = 0.0
+catchUp = true
+catchUpOnEnd = false
+enabled = true
+pulledString = false
+
+[lastBrush.brush.texture]
+brightness = 0.0
+contrast = 0.0
+depth = 1.0
+eachTip = false
+enabled = false
+invert = false
+mode = "multiply"
+scale = 1.0
+
+[lastBrush.brush.texture.depthJitter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.texture.pattern]
+
+[lastBrush.brush.texture.pattern.procedural]
+seed = 1
+size = 128
+style = "paper"
+
+[lastBrush.brush.transfer]
+enabled = false
+
+[lastBrush.brush.transfer.flow]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.transfer.mix]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.transfer.opacity]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[lastBrush.brush.transfer.wetness]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes]
+owner = "CloneStamp"
+
+[toolBrushes.brushes]
+
+[toolBrushes.brushes.Brush]
+aliased = false
+angle = 0.0
+background = [1.0, 1.0, 1.0, 1.0]
+behind = false
+buildUp = false
+buildUpRate = 10.0
+color = [0.0, 0.0, 0.0, 1.0]
+erase = false
+flipX = false
+flipY = false
+flow = 1.0
+hardness = 1.0
+mode = "Normal"
+noise = false
+opacity = 1.0
+pressureOpacity = false
+pressureSize = false
+protectTexture = false
+roundness = 1.0
+seed = 0
+size = 20.0
+spacing = 0.10000000149011612
+spacingEnabled = true
+tip = "round"
+wetEdges = false
+
+[toolBrushes.brushes.Brush.colorDynamics]
+brightnessJitter = 0.0
+enabled = false
+hueJitter = 0.0
+perTip = true
+purity = 0.0
+saturationJitter = 0.0
+
+[toolBrushes.brushes.Brush.colorDynamics.fgBg]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Brush.dualBrush]
+angle = 0.0
+bothAxes = false
+count = 1
+enabled = false
+flip = false
+hardness = 1.0
+mode = "multiply"
+roundness = 1.0
+scatter = 0.0
+size = 20.0
+spacing = 0.25
+tip = "round"
+
+[toolBrushes.brushes.Brush.locks]
+buildUp = false
+colorDynamics = false
+dualBrush = false
+noise = false
+pose = false
+protectTexture = false
+scattering = false
+shapeDynamics = false
+smoothing = false
+texture = false
+transfer = false
+wetEdges = false
+
+[toolBrushes.brushes.Brush.mixer]
+cleanAfterStroke = true
+flow = 1.0
+load = 0.5
+loadAfterStroke = true
+mix = 0.5
+sampleAllLayers = false
+solidColorsOnly = false
+wet = 0.5
+
+[toolBrushes.brushes.Brush.pose]
+enabled = false
+overridePressure = false
+overrideRotation = false
+overrideTilt = false
+overrideTiltX = false
+overrideTiltY = false
+pressure = 1.0
+rotation = 0.0
+tiltX = 0.0
+tiltY = 0.0
+
+[toolBrushes.brushes.Brush.scattering]
+bothAxes = false
+count = 1
+enabled = false
+
+[toolBrushes.brushes.Brush.scattering.countJitter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Brush.scattering.scatter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Brush.shapeDynamics]
+brushProjection = false
+enabled = true
+flipXJitter = false
+flipYJitter = false
+tiltScale = 2.0
+
+[toolBrushes.brushes.Brush.shapeDynamics.angle]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Brush.shapeDynamics.roundness]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.25
+
+[toolBrushes.brushes.Brush.shapeDynamics.size]
+control = "penPressure"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Brush.smoothing]
+adjustForZoom = true
+amount = 0.10000000149011612
+catchUp = true
+catchUpOnEnd = false
+enabled = true
+pulledString = false
+
+[toolBrushes.brushes.Brush.texture]
+brightness = 0.0
+contrast = 0.0
+depth = 1.0
+eachTip = false
+enabled = false
+invert = false
+mode = "multiply"
+scale = 1.0
+
+[toolBrushes.brushes.Brush.texture.depthJitter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Brush.texture.pattern]
+
+[toolBrushes.brushes.Brush.texture.pattern.procedural]
+seed = 1
+size = 128
+style = "paper"
+
+[toolBrushes.brushes.Brush.transfer]
+enabled = false
+
+[toolBrushes.brushes.Brush.transfer.flow]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Brush.transfer.mix]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Brush.transfer.opacity]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Brush.transfer.wetness]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush]
+aliased = false
+angle = 0.0
+background = [1.0, 1.0, 1.0, 1.0]
+behind = false
+buildUp = false
+buildUpRate = 10.0
+color = [0.0, 0.0, 0.0, 1.0]
+erase = false
+flipX = false
+flipY = false
+flow = 1.0
+hardness = 0.0
+mode = "Normal"
+noise = false
+opacity = 1.0
+pressureOpacity = false
+pressureSize = false
+protectTexture = false
+roundness = 1.0
+seed = 0
+size = 21.0
+spacing = 0.25
+spacingEnabled = true
+tip = "round"
+wetEdges = false
+
+[toolBrushes.brushes.HistoryBrush.colorDynamics]
+brightnessJitter = 0.0
+enabled = false
+hueJitter = 0.0
+perTip = true
+purity = 0.0
+saturationJitter = 0.0
+
+[toolBrushes.brushes.HistoryBrush.colorDynamics.fgBg]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.dualBrush]
+angle = 0.0
+bothAxes = false
+count = 1
+enabled = false
+flip = false
+hardness = 1.0
+mode = "multiply"
+roundness = 1.0
+scatter = 0.0
+size = 20.0
+spacing = 0.25
+tip = "round"
+
+[toolBrushes.brushes.HistoryBrush.locks]
+buildUp = false
+colorDynamics = false
+dualBrush = false
+noise = false
+pose = false
+protectTexture = false
+scattering = false
+shapeDynamics = false
+smoothing = false
+texture = false
+transfer = false
+wetEdges = false
+
+[toolBrushes.brushes.HistoryBrush.mixer]
+cleanAfterStroke = true
+flow = 1.0
+load = 0.5
+loadAfterStroke = true
+mix = 0.5
+sampleAllLayers = false
+solidColorsOnly = false
+wet = 0.5
+
+[toolBrushes.brushes.HistoryBrush.pose]
+enabled = false
+overridePressure = false
+overrideRotation = false
+overrideTilt = false
+overrideTiltX = false
+overrideTiltY = false
+pressure = 1.0
+rotation = 0.0
+tiltX = 0.0
+tiltY = 0.0
+
+[toolBrushes.brushes.HistoryBrush.scattering]
+bothAxes = false
+count = 1
+enabled = false
+
+[toolBrushes.brushes.HistoryBrush.scattering.countJitter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.scattering.scatter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.shapeDynamics]
+brushProjection = false
+enabled = false
+flipXJitter = false
+flipYJitter = false
+tiltScale = 0.0
+
+[toolBrushes.brushes.HistoryBrush.shapeDynamics.angle]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.shapeDynamics.roundness]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.shapeDynamics.size]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.smoothing]
+adjustForZoom = true
+amount = 0.10000000149011612
+catchUp = true
+catchUpOnEnd = false
+enabled = true
+pulledString = false
+
+[toolBrushes.brushes.HistoryBrush.texture]
+brightness = 0.0
+contrast = 0.0
+depth = 1.0
+eachTip = false
+enabled = false
+invert = false
+mode = "multiply"
+scale = 1.0
+
+[toolBrushes.brushes.HistoryBrush.texture.depthJitter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.texture.pattern]
+
+[toolBrushes.brushes.HistoryBrush.texture.pattern.procedural]
+seed = 1
+size = 128
+style = "paper"
+
+[toolBrushes.brushes.HistoryBrush.transfer]
+enabled = false
+
+[toolBrushes.brushes.HistoryBrush.transfer.flow]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.transfer.mix]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.transfer.opacity]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.HistoryBrush.transfer.wetness]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser]
+aliased = false
+angle = 0.0
+background = [1.0, 1.0, 1.0, 1.0]
+behind = false
+buildUp = false
+buildUpRate = 10.0
+color = [0.0, 0.0, 0.0, 1.0]
+erase = false
+flipX = false
+flipY = false
+flow = 1.0
+hardness = 1.0
+mode = "Normal"
+noise = false
+opacity = 1.0
+pressureOpacity = false
+pressureSize = false
+protectTexture = false
+roundness = 1.0
+seed = 0
+size = 13.0
+spacing = 0.25
+spacingEnabled = true
+tip = "round"
+wetEdges = false
+
+[toolBrushes.brushes.Eraser.colorDynamics]
+brightnessJitter = 0.0
+enabled = false
+hueJitter = 0.0
+perTip = true
+purity = 0.0
+saturationJitter = 0.0
+
+[toolBrushes.brushes.Eraser.colorDynamics.fgBg]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.dualBrush]
+angle = 0.0
+bothAxes = false
+count = 1
+enabled = false
+flip = false
+hardness = 1.0
+mode = "multiply"
+roundness = 1.0
+scatter = 0.0
+size = 20.0
+spacing = 0.25
+tip = "round"
+
+[toolBrushes.brushes.Eraser.locks]
+buildUp = false
+colorDynamics = false
+dualBrush = false
+noise = false
+pose = false
+protectTexture = false
+scattering = false
+shapeDynamics = false
+smoothing = false
+texture = false
+transfer = false
+wetEdges = false
+
+[toolBrushes.brushes.Eraser.mixer]
+cleanAfterStroke = true
+flow = 1.0
+load = 0.5
+loadAfterStroke = true
+mix = 0.5
+sampleAllLayers = false
+solidColorsOnly = false
+wet = 0.5
+
+[toolBrushes.brushes.Eraser.pose]
+enabled = false
+overridePressure = false
+overrideRotation = false
+overrideTilt = false
+overrideTiltX = false
+overrideTiltY = false
+pressure = 1.0
+rotation = 0.0
+tiltX = 0.0
+tiltY = 0.0
+
+[toolBrushes.brushes.Eraser.scattering]
+bothAxes = false
+count = 1
+enabled = false
+
+[toolBrushes.brushes.Eraser.scattering.countJitter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.scattering.scatter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.shapeDynamics]
+brushProjection = false
+enabled = true
+flipXJitter = false
+flipYJitter = false
+tiltScale = 0.0
+
+[toolBrushes.brushes.Eraser.shapeDynamics.angle]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.shapeDynamics.roundness]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.shapeDynamics.size]
+control = "penPressure"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.smoothing]
+adjustForZoom = true
+amount = 0.0
+catchUp = true
+catchUpOnEnd = false
+enabled = true
+pulledString = false
+
+[toolBrushes.brushes.Eraser.texture]
+brightness = 0.0
+contrast = 0.0
+depth = 1.0
+eachTip = false
+enabled = false
+invert = false
+mode = "multiply"
+scale = 1.0
+
+[toolBrushes.brushes.Eraser.texture.depthJitter]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.texture.pattern]
+
+[toolBrushes.brushes.Eraser.texture.pattern.procedural]
+seed = 1
+size = 128
+style = "paper"
+
+[toolBrushes.brushes.Eraser.transfer]
+enabled = false
+
+[toolBrushes.brushes.Eraser.transfer.flow]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.transfer.mix]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.transfer.opacity]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[toolBrushes.brushes.Eraser.transfer.wetness]
+control = "off"
+curve = [[0.0, 0.0], [1.0, 1.0]]
+fadeSteps = 25
+jitter = 0.0
+minimum = 0.0
+
+[panelLayout]
+
+[panelLayout.docking]
+hidden = [["character", { anchor = "paragraph", closed_with = ["character", "paragraph"], group = { column = { iconic = false, side = "End" }, minimized = false }, placement = { Tab = { before = "paragraph" } }, sibling = [] }], ["paragraph", { anchor = "layers", closed_with = ["character", "paragraph"], group = { column = { iconic = false, side = "End" }, minimized = false }, placement = { Group = { below = false } }, sibling = [] }], ["brushSettings", { anchor = "brushes", group = { column = { iconic = true, side = "End" }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["styles", { floating = [400.0, 140.0, 300.0, 420.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["shapes", { floating = [400.0, 140.0, 300.0, 420.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["toolPresets", { floating = [400.0, 140.0, 208.0, 380.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["cloneSource", { floating = [400.0, 140.0, 300.0, 360.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["characterStyles", { floating = [400.0, 140.0, 280.0, 360.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["paragraphStyles", { floating = [400.0, 140.0, 280.0, 360.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["glyphs", { floating = [400.0, 140.0, 360.0, 320.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["timeline", { anchor = "canvas", placement = { Split = "Bottom" }, sibling = ["canvas"], size = { FixedSecond = 220.0 } }], ["modifierKeys", { floating = [400.0, 140.0, 240.0, 140.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["gradientEditor", { floating = [400.0, 140.0, 520.0, 440.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["measurementLog", { floating = [520.0, 470.0, 620.0, 320.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }], ["notes", { floating = [1140.0, 300.0, 260.0, 300.0], group = { column = { iconic = false }, minimized = false }, placement = { Tab = {} }, sibling = [] }]]
+version = 4
+
+[panelLayout.docking.layout]
+floating = []
+
+[panelLayout.docking.layout.root]
+
+[panelLayout.docking.layout.root.Split]
+axis = "X"
+
+[panelLayout.docking.layout.root.Split.first]
+
+[panelLayout.docking.layout.root.Split.first.Dock]
+columns = [{ groups = [{ active = 0, minimized = false, panels = ["toolbar"] }], iconic = false, steps = 2 }]
+side = "Start"
+
+[panelLayout.docking.layout.root.Split.second]
+
+[panelLayout.docking.layout.root.Split.second.Split]
+axis = "X"
+
+[panelLayout.docking.layout.root.Split.second.Split.first]
+
+[panelLayout.docking.layout.root.Split.second.Split.first.Tabs]
+active = 0
+panels = ["canvas"]
+
+[panelLayout.docking.layout.root.Split.second.Split.second]
+
+[panelLayout.docking.layout.root.Split.second.Split.second.Dock]
+columns = [{ groups = [{ active = 0, minimized = false, panels = ["color", "swatches", "gradients", "patterns"] }, { active = 0, minimized = false, panels = ["properties", "adjustments"] }, { active = 0, minimized = false, panels = ["layers", "channels", "paths"] }], iconic = false }, { groups = [{ active = 0, minimized = false, panels = ["navigator", "histogram", "info"] }, { active = 0, minimized = false, panels = ["history", "actions", "layerComps"] }, { active = 0, minimized = false, panels = ["brushes"] }], iconic = true }]
+side = "End"
+
+[panelLayout.docking.layout.root.Split.second.Split.size]
+Ratio = 0.800000011920929
+
+[panelLayout.docking.layout.root.Split.size]
+FixedFirst = 60.0
+
+[panelLayout.panels]
+context_task_bar = true
+menu_bar = true
+options_bar = true
+status_bar = true
+
+[panelLayout.panels.task_bar]
+pinned = false

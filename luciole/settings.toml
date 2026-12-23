@@ -1,0 +1,8 @@
+schema_version = 1
+
+[browser]
+miller_column_width = 553
+preview_width = 208
+show_hidden = true
+show_preview = false
+view_mode = "miller"

@@ -1,0 +1,133 @@
+schema_version = 1
+tab = "Insert"
+backstage = false
+backstagePage = "saveAs"
+ribbonCollapsed = false
+quickAccessToolbar = true
+recent = ["~/Docs/00725105101090_Offline1.docx", "~/00725105101090_Offline1,docx.docx", "~/Downloads/Cover page sample.docx"]
+recentSymbols = []
+dateTimeFormat = ""
+dateTimeLanguage = ""
+dateTimeUpdate = false
+recentColors = []
+theme = "dark"
+uiScale = 125
+animations = "system"
+navTab = "results"
+navPane = true
+stylesPaneDock = "right"
+showDiscord = true
+author = "Rahman Ragib"
+language = "auto"
+readAloudRate = 1.0
+readAloudSkipCitations = true
+keytipsEnabled = true
+darkPage = false
+numerals = "arabic"
+checkSpelling = true
+caretAnimation = true
+captionLabels = []
+lastCaptionLabel = ""
+inkPens = []
+initials = ""
+optionsPane = "general"
+recentCount = 12
+miniToolbar = true
+alignmentGuides = true
+startScreen = true
+printBackgrounds = false
+updateFieldsBeforePrint = false
+dictionary = []
+displayServer = "auto"
+statusCount = "words"
+fontDownloadNotice = true
+scrollSpeed = "normal"
+touchpadScrollSpeed = "normal"
+
+[fontPicker]
+favorites = []
+recent = ["JetBrainsMono Nerd Font Mono", "JetBrainsMono Nerd Font Propo"]
+recent_limit = 10
+preview = "medium"
+names_in_english = false
+samples_on_white = false
+
+[panePlaces]
+
+[editing]
+countNotes = true
+paperColor = "document"
+textSmoothing = "system"
+printMarkup = false
+detectLanguage = true
+typingReplacesSelection = true
+insertKeyOvertype = false
+overtype = false
+markGrammar = true
+checkSpelling = true
+readPageColor = "none"
+ignoreUppercase = true
+ignoreNumbers = true
+ignoreInternet = true
+userTemplatesFolder = "/home/rahmanragib/Docs"
+
+[editing.markup]
+comments = true
+ink = true
+insertionsDeletions = true
+formatting = true
+balloons = "commentsAndFormatting"
+commentDisplay = "margin"
+insertMark = "underline"
+deleteMark = "strikethrough"
+changedLines = "outside"
+trackFormatting = true
+moveFromMark = "doubleStrikethrough"
+moveFromColor = [26, 127, 55]
+moveToMark = "doubleUnderline"
+moveToColor = [26, 127, 55]
+
+[editing.marks]
+tabs = false
+spaces = false
+paragraphs = false
+hidden = false
+
+[editing.autocorrect]
+enabled = true
+replaceText = true
+twoInitialCaps = true
+capSentences = true
+capCells = true
+capDays = true
+capsLock = true
+smartQuotes = true
+fractions = true
+ordinals = true
+boldItalic = false
+dashes = true
+links = true
+bullets = true
+numbering = true
+borderLines = true
+tabIndent = false
+headingStyles = false
+doubleSpacePeriod = false
+entries = []
+removed = []
+exceptions = []
+exceptionsRemoved = []
+initialCapsExceptions = []
+autoAddFirstLetter = true
+autoAddInitialCaps = true
+
+[keyboard]
+
+[ribbon]
+
+[integrations]
+allowAgentControl = true
+controlPort = 0
+readRoot = ""
+writeRoot = ""
+whenAppClosed = "launch"
