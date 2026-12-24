@@ -57,3 +57,8 @@
 font-family = SpaceMono Nerd Font Mono
 theme = Dracula+ High Contrast
 font-size = 14
+background-opacity = 0.7
+background-opacity-cells = true
+background-blur = true
+unfocused-split-opacity = 0.8
+mouse-scroll-multiplier = precision:1,discrete:4

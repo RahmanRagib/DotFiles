@@ -116,13 +116,12 @@ hl.config({
     general = {
         gaps_in  = 3,--space between existing panes 
         gaps_out = { top = 9, right = 7, bottom = 7, left = 7 },--space betwen space & panes
-        border_size = 2,
+        border_size = 1,
 
           col = {
-            active_border   = { colors = {"rgba(cc66bdee)"}, angle = 45 },
-            inactive_border = "rgba(4e166aaa)",
-        },
-
+        active_border   = { colors = { "rgba(ffffffcc)", "rgba(cc66bd55)" }, angle = 45 },
+        inactive_border = "rgba(ffffff22)",
+    },
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
         resize_on_border = false,
 
@@ -133,8 +132,14 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 5, -- From Umbriel: appearance.corner_radius = 5
+        rounding       = 8, -- From Umbriel: appearance.corner_radius = 5
         rounding_power = 2,
+        glow = {
+        enabled      = true,
+        range        = 6,
+        render_power = 3,
+        color        = "rgba(ffffff22)", -- subtle inner sheen; set enabled=false if it looks milky
+    },
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
@@ -150,8 +155,9 @@ hl.config({
         blur = {
             enabled   = true,
             size      = 8, -- From Umbriel: appearance.blur.radius = 8
-            passes    = 1,
+            passes    = 2,
             vibrancy  = 0.1696,
+            
         },
     },
 
@@ -210,23 +216,25 @@ hl.curve("quick",          { type = "bezier", points = { {0.15, 0},    {0.1, 1} 
 
 -- Default springs
 hl.curve("easy",           { type = "spring", mass = 1, stiffness = 238.1191, damping = 24.21279333 })
-
+hl.curve("gentle", { type = "spring", mass = 3, stiffness = 140, damping = 25 })
+--animations
 hl.animation({ leaf = "global",        enabled = true,  speed = 10,   bezier = "default" })
-hl.animation({ leaf = "border",        enabled = true,  speed = 5.39, bezier = "easeOutQuint" })
-hl.animation({ leaf = "windows",       enabled = true,  speed = 4.79, spring = "easy" })
-hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 4.1,  spring = "easy",         style = "popin 87%" })
-hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 1.49, bezier = "linear",       style = "popin 87%" })
-hl.animation({ leaf = "fadeIn",        enabled = true,  speed = 1.73, bezier = "almostLinear" })
-hl.animation({ leaf = "fadeOut",       enabled = true,  speed = 1.46, bezier = "almostLinear" })
-hl.animation({ leaf = "fade",          enabled = true,  speed = 3.03, bezier = "quick" })
-hl.animation({ leaf = "layers",        enabled = true,  speed = 3.81, bezier = "easeOutQuint" })
-hl.animation({ leaf = "layersIn",      enabled = true,  speed = 4,    bezier = "easeOutQuint", style = "fade" })
-hl.animation({ leaf = "layersOut",     enabled = true,  speed = 1.5,  bezier = "linear",       style = "fade" })
-hl.animation({ leaf = "fadeLayersIn",  enabled = true,  speed = 1.79, bezier = "almostLinear" })
-hl.animation({ leaf = "fadeLayersOut", enabled = true,  speed = 1.39, bezier = "almostLinear" })
-hl.animation({ leaf = "workspaces",    enabled = true,  speed = 1.94, bezier = "almostLinear", style = "fade" })
-hl.animation({ leaf = "workspacesIn",  enabled = true,  speed = 1.21, bezier = "almostLinear", style = "fade" })
-hl.animation({ leaf = "workspacesOut", enabled = true,  speed = 1.94, bezier = "almostLinear", style = "fade" })
+hl.animation({ leaf = "border",        enabled = true,  speed = 3.6, bezier = "easeOutQuint" })
+hl.animation({ leaf = "windows",       enabled = true,  speed = 4.8, spring = "easy" })
+hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 3.6, bezier = "easeOutQuint", style = "slidefadevert" })
+hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 3.6, bezier = "almostLinear", style = "slidefadevert" })
+hl.animation({ leaf = "windowsMove",   enabled = true,  speed = 2.4, bezier = "almostLinear" })
+hl.animation({ leaf = "fadeIn",        enabled = true,  speed = 2.8, bezier = "almostLinear" })
+hl.animation({ leaf = "fadeOut",       enabled = true,  speed = 2.4, bezier = "almostLinear" })
+hl.animation({ leaf = "fade",          enabled = true,  speed = 3, bezier = "quick" })
+hl.animation({ leaf = "layers",        enabled = true,  speed = 3.8, bezier = "easeOutQuint" })
+hl.animation({ leaf = "layersIn",      enabled = true,  speed = 4,    bezier = "linear", style = "slidefade" })
+hl.animation({ leaf = "layersOut",     enabled = true,  speed = 4,  bezier = "linear",       style = "slidefade" })
+hl.animation({ leaf = "fadeLayersIn",  enabled = true,  speed = 2.4, bezier = "almostLinear" })
+hl.animation({ leaf = "fadeLayersOut", enabled = true,  speed = 2.4, bezier = "almostLinear" })
+hl.animation({ leaf = "workspaces",    enabled = true, speed = 2.6, bezier = "almostLinear", style = "slidefade 20%" })
+hl.animation({ leaf = "workspacesIn",  enabled = true, speed = 2.6, bezier = "almostLinear", style = "slidefade 20%" })
+hl.animation({ leaf = "workspacesOut", enabled = true, speed = 2.6, bezier = "almostLinear", style = "slidefade 20%" })
 hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "quick" })
 
 -- Ref https://wiki.hypr.land/configuring/core/rules/workspace-rules/
@@ -250,7 +258,10 @@ hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "
 -- See https://wiki.hypr.land/configuring/layouts/dwindle-layout/ for more
 hl.config({
     dwindle = {
-        preserve_split = true, -- You probably want this
+        preserve_split = true, -- You probably want thissmart_split
+        precise_mouse_move = true,
+        smart_resizing = true,
+        force_split = 2,
     },
 })
 
@@ -278,6 +289,8 @@ hl.config({
         force_default_wallpaper = 0,      -- never use the mascot wallpapers
         disable_splash_rendering = true,
         background_color = 0x000000,      -- solid colour while the shell loads
+        animate_manual_resizes = true,
+        animate_mouse_windowdragging = true,
     },
 })
 
@@ -306,6 +319,7 @@ hl.config({
         kb_rules   = "",
 
         follow_mouse = 1,
+        emulate_discrete_scroll = 0,
 
         sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
 
@@ -391,7 +405,7 @@ hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ direction = "right" })) -- wh
 -- Workspaces (Umbriel: Mod+1..9 switch, Mod+Shift+1..9 move window)
 for i = 1, 9 do
     hl.bind(mainMod .. " + " .. i,         hl.dsp.focus({ workspace = i }))
-    hl.bind(mainMod .. " + SHIFT + " .. i, hl.dsp.window.move({ workspace = i }))
+    hl.bind(mainMod .. " + SHIFT + " .. i, hl.dsp.window.move({ workspace = i, follow = true }))
 end
 
 -- Scratchpad (maps Umbriel's scratchpad to Hyprland's special workspace)
@@ -458,8 +472,9 @@ hl.window_rule({
 -- From Umbriel: blur Noctalia shell surfaces (bar, notifications, dock,
 -- panels, OSDs and desktop widgets) with their popups.
 hl.layer_rule({
-    name  = "noctalia-blur",
-    match = { namespace = '^noctalia-(bar-[^"]+|notification|dock|panel|attached-panel|osd|desktop-widget-[^"]*)$' },
+     name  = "noctalia-no-anim",
+    match = { namespace = '^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$' },
+    no_anim = true,
 
     blur          = true,
     ignore_alpha  = 0.4,

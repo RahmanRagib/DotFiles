@@ -5,12 +5,12 @@
 palette = "arch"
 
 format = """
-[ ](muted)[  ](bold cup)$directory\
+[  ](muted)(bold cup)$directory\
 $git_branch$git_commit$git_state$git_status\
 $kubernetes$docker_context$package$golang$java$lua$nodejs$php$python$ruby$rust$terraform\
 $aws$gcloud$azure\
 $cmd_duration$status$time
-[ ](muted)$character"""
+[   ](muted)$character"""
 
 # ───────────── Palettes ─────────────
 
@@ -72,9 +72,9 @@ repo_root_style = "bold dir"
 before_repo_root_style = "bold dir"
 
 [character]
-success_symbol = "[ \uedfb](bold prompt)"
-error_symbol = "[ \uedfb](bold red)"
-format = "$symbol "
+success_symbol = "[❯](bold yellow)"
+error_symbol = "[❯](bold red)"
+vimcmd_symbol = "[❮](bold green)"
 
 [python]
 symbol = "\ue235 "

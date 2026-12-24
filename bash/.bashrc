@@ -11,3 +11,5 @@ PS1='[\u@\h \W]\$ '
 
 # opencode
 export PATH=/home/rahmanragib/.opencode/bin:$PATH
+
+. "$HOME/.local/share/../bin/env"

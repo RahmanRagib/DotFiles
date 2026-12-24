@@ -19,6 +19,7 @@ fi
 
 zstyle ':completion:*' menu select
 zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}' 'r:|[._-]=* r:|=*' 'l:|=* r:|=*'
+eval "$(dircolors -b)"
 zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
 zstyle ':completion:*' group-name ''
 zstyle ':completion:*:descriptions' format '%F{yellow}-- %d --%f'
@@ -84,3 +85,5 @@ export VISUAL=${VISUAL:-ox}
 
 # ----------------------------------------------------------------- starship --
 eval "$(starship init zsh)"
+
+. "$HOME/.local/share/../bin/env"

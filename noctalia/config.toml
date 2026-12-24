@@ -136,7 +136,7 @@ corner_radius_scale = 0.9000000134110451
 font_family = "Space Grotesk"
 
     [shell.animation]
-    speed = 1.25
+    speed = 0.6500000096857548
 
     [shell.greeter_sync]
     auto_sync = true
@@ -200,6 +200,7 @@ wallpaper_scheme = "vibrant"
 
 [wallpaper]
 directory = "/home/rahmanragib/Wallpaper"
+transition_duration = 2100
 
     [wallpaper.default]
     path = "/home/rahmanragib/Wallpaper/ALLqk82.png"
@@ -292,7 +293,7 @@ font_weight = 1000
 hide_album_art = true
 icon_color = "on_surface"
 max_length = 203
-min_length = 83
+min_length = 82
 scale = 0.9000000000000001
 show_tooltip = false
 title_scroll = "while_playing"
