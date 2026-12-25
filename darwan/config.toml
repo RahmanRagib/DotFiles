@@ -2,6 +2,7 @@
 theme = "material-you"
 
 [themes.material-you]
-font_text = "Space Grotesk"
-font_clock = "Doto"
+font_text = "DepartureMono Nerd Font Mono"
+font_clock = "DepartureMono Nerd Font Mono"
 variant = "dark"
+text_color = "#f7d6ff"

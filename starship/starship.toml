@@ -2,15 +2,15 @@
 # Change colors: edit the `palette` line below (arch, vif, terminal, nord, mocha).
 # Change icon: replace the glyph in the `format` line.
 "$schema" = 'https://starship.rs/config-schema.json'
-palette = "arch"
+palette = "hush"
 
 format = """
-[  ](muted)(bold cup)$directory\
+(muted)(bold cup)$directory\
 $git_branch$git_commit$git_state$git_status\
 $kubernetes$docker_context$package$golang$java$lua$nodejs$php$python$ruby$rust$terraform\
 $aws$gcloud$azure\
 $cmd_duration$status$time
-[   ](muted)$character"""
+[ ](muted)$character"""
 
 # ───────────── Palettes ─────────────
 
@@ -23,6 +23,15 @@ git = "#9fd8f7"
 lang = "#e6edf3"
 venv = "#6fd0e8"
 muted = "#5c6773"
+
+[palettes.hush]
+cup    = "#ff9ad8"   # soft pink accent
+dir    = "#f47ac7"   # Hush pink
+prompt = "#ff4fb8"   # hot magenta for ❯
+git    = "#d9a7ff"   # lavender hair
+lang   = "#f7d6ff"   # pale lilac sheen
+venv   = "#9fc1ff"   # light-blue hair tip
+muted  = "#92759f"   # dusty mauve
 
 # Saturated colors, independent of terminal theme
 [palettes.vif]
@@ -72,7 +81,7 @@ repo_root_style = "bold dir"
 before_repo_root_style = "bold dir"
 
 [character]
-success_symbol = "[❯](bold yellow)"
+success_symbol = "[❯](bold prompt)"
 error_symbol = "[❯](bold red)"
 vimcmd_symbol = "[❮](bold green)"
 

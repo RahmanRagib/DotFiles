@@ -1,58 +1,47 @@
 [accessibility]
+font_scale = 1.0000000074505806
 ui_scale = 1.250000011175871
 
 [bar]
 order = [ "main" ]
 
     [bar.main]
-    background_opacity = 0.0
-    border_width = 0
+    background_opacity = 0.6799999848008156
+    border = "primary_container"
+    border_width = 2.5
     capsule = true
     capsule_border = "#ffffff40"
     capsule_border_width = 0.0
-    capsule_fill = "surface_container"
+    capsule_fill = "on_primary"
+    capsule_foreground = "on_secondary"
     capsule_opacity = 0.58
     capsule_padding = 8
-    capsule_thickness = 0.8
+    capsule_thickness = 0.7899999860674143
     center = [ "clock" ]
     color = "on_surface_variant"
     compositor_blur = true
     concave_edge_corners = false
     contact_shadow = true
     enabled = true
-    end = [ "group:system", "session" ]
-    font_family = "Space Grotesk"
-    font_scale = 1.2499999795109034
-    font_weight = 1000
+    end = [ "group:g2", "session" ]
+    font_family = "DotMatrix Code SemiExpanded"
+    font_scale = 0.9999999850988388
+    font_weight = 700
     hover_highlight = false
     icon_color = "error"
     margin_edge = 6
-    margin_ends = 2
-    padding = 18
+    margin_ends = 8
+    padding = 13
     position = "top"
-    radius = 18
+    radius = 6
+    radius_bottom_right = 5
     reserve_space = true
-    scale = 1.15
+    scale = 1.0000000074505806
     shadow = true
     show_tooltip = false
     start = [ "launcher", "group:g1", "media" ]
-    thickness = 47
+    thickness = 35
     widget_spacing = 10
-
-        [[bar.main.capsule_group]]
-        accordion = false
-        accordion_direction = "end"
-        border = "secondary_container"
-        border_width = 0.0
-        enabled = true
-        fill = "shadow"
-        foreground = "#FF80F5"
-        id = "system"
-        members = [ "ram", "cpu", "gpu", "volume", "brightness", "bluetooth", "clipboard", "notifications", "battery" ]
-        opacity = 0.5799999833106995
-        padding = 6.0
-        radius = 8.0
-        widget_spacing = 8
 
         [[bar.main.capsule_group]]
         accordion = false
@@ -60,12 +49,27 @@ order = [ "main" ]
         border = "hover"
         border_width = 0.0
         enabled = true
-        fill = "shadow"
+        fill = "hover"
         foreground = "shadow"
         id = "g1"
         members = [ "control-center", "workspaces" ]
-        opacity = 0.5799999833106995
-        padding = 8.0
+        opacity = 0.0
+        padding = 0.0
+        widget_spacing = 13
+
+        [[bar.main.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "#FFFFFF40"
+        border_width = 0.0
+        enabled = true
+        fill = "on_primary"
+        foreground = "primary"
+        id = "g2"
+        members = [ "ram", "cpu", "gpu", "volume", "brightness", "bluetooth", "clipboard", "notifications", "battery" ]
+        opacity = 0.0
+        padding = 0.0
+        widget_spacing = 7
 
 [control_center]
 width = 850
@@ -133,10 +137,10 @@ scale = 1.1000000089406967
 
 [shell]
 corner_radius_scale = 0.9000000134110451
-font_family = "Space Grotesk"
+font_family = "Pixelify Sans SemiBold"
 
     [shell.animation]
-    speed = 0.6500000096857548
+    speed = 0.6000000089406967
 
     [shell.greeter_sync]
     auto_sync = true
@@ -194,7 +198,7 @@ font_family = "Space Grotesk"
 [theme]
 builtin = "Noctalia"
 community_palette = "Oxocarbon"
-custom_palette = "NoctaliaPink"
+custom_palette = "Hush"
 source = "custom"
 wallpaper_scheme = "vibrant"
 
@@ -214,41 +218,65 @@ transition_duration = 2100
 [widget.battery]
 capsule_border_width = 0.0
 capsule_fill = "on_surface"
-color = "#FF80F5"
+capsule_padding = 4
+color = "on_primary_container"
 display_mode = "graphic"
-font_family = "Space Grotesk"
-font_scale = 0.71
-font_weight = 1000
-icon_color = "#FF80F5"
+font_family = "DotMatrix Code SemiExpanded"
+font_scale = 1.0
+font_weight = 700
+icon_color = "on_primary_container"
 scale = 1.3
 
+[widget.bluetooth]
+font_family = "DotMatrix Code SemiExpanded"
+font_weight = 700
+scale = 1.3
+
+[widget.brightness]
+font_family = "DotMatrix Code SemiExpanded"
+font_weight = 700
+peek = true
+scale = 1.3
+
+[widget.clipboard]
+scale = 1.2
+
 [widget.clock]
+capsule = false
 capsule_border = "secondary_container"
 capsule_border_width = 0.0
 capsule_fill = "shadow"
-capsule_foreground = "tertiary"
+capsule_foreground = "hover"
 capsule_padding = 14
 capsule_radius = 6
-color = "#FF80F5"
+color = "on_primary_container"
+font_family = "DotMatrix Code SemiExpanded"
+font_scale = 1.03
+font_weight = 700
 format = "{:%H:%M, %D}"
-icon_color = "scrim"
+icon_color = "shadow"
+scale = 1.1500000000000001
 show_glyph = false
 
 [widget.control-center]
 capsule = true
-capsule_border = "secondary_container"
-capsule_border_width = 1.0
-capsule_fill = "secondary_container"
-capsule_padding = 14
-capsule_radius = 20
+capsule_border = "primary_container"
+capsule_border_width = 0.0
+capsule_fill = "on_secondary_container"
+capsule_opacity = 0.0
+capsule_padding = 0
+capsule_radius = 12
 color = "tertiary"
-font_scale = 1.02
+font_scale = 1.26
 glyph = "circuit-resistor"
-icon_color = "#DD00FF"
-scale = 1.4000000000000001
+icon_color = "secondary"
+scale = 1.25
 
 [widget.cpu]
 custom_label = "CPU "
+font_family = "DotMatrix Code SemiExpanded"
+font_weight = 700
+scale = 1.1
 show_glyph = false
 stat = "cpu_temp"
 type = "sysmon"
@@ -256,6 +284,9 @@ visualization = "gauge"
 
 [widget.gpu]
 custom_label = "GPU "
+font_family = "DotMatrix Code SemiExpanded"
+font_weight = 700
+scale = 1.1
 show_glyph = false
 stat = "gpu_temp"
 type = "sysmon"
@@ -266,17 +297,17 @@ capsule = true
 capsule_border = "shadow"
 capsule_border_width = 0.0
 capsule_fill = "shadow"
-capsule_foreground = "shadow"
-capsule_opacity = 0.58
-capsule_padding = 13
-capsule_radius = 20
+capsule_foreground = "hover"
+capsule_opacity = 0.0
+capsule_padding = 4
+capsule_radius = 13
 color = "shadow"
 custom_image = ""
 custom_image_colorize = true
 font_scale = 1.17
 glyph = "noctalia"
-icon_color = "#DD00FF"
-scale = 1.15
+icon_color = "primary"
+scale = 1.25
 
 [widget.media]
 art_size = 12
@@ -287,31 +318,53 @@ capsule_fill = "on_primary"
 capsule_foreground = "tertiary"
 capsule_padding = 15
 color = "on_surface"
-font_family = "Doto"
-font_scale = 0.99
-font_weight = 1000
+font_family = "DotMatrix Sans SemiExpanded"
+font_scale = 1.02
+font_weight = 700
 hide_album_art = true
 icon_color = "on_surface"
-max_length = 203
+max_length = 201
 min_length = 82
-scale = 0.9000000000000001
+scale = 1.0
 show_tooltip = false
 title_scroll = "while_playing"
 
+[widget.notifications]
+capsule = true
+capsule_padding = 4
+font_family = "DotMatrix Code SemiExpanded"
+font_scale = 0.97
+font_weight = 700
+scale = 1.3
+
+[widget.ram]
+font_family = "DotMatrix Code SemiExpanded"
+font_weight = 700
+scale = 1.1
+
 [widget.session]
+capsule = true
 capsule_border = "error_container"
+capsule_border_width = 0.0
 capsule_fill = "#FF0000"
 capsule_foreground = "#FF0000"
-capsule_opacity = 0.99
-capsule_padding = 10
-capsule_radius = 25
+capsule_opacity = 0.0
+capsule_padding = 4
+capsule_radius = 0
 color = "#6C0113"
-font_scale = 1.58
-icon_color = "scrim"
-scale = 1.2
+font_scale = 1.2
+icon_color = "primary"
+scale = 1.25
+
+[widget.volume]
+font_family = "DotMatrix Code SemiExpanded"
+font_scale = 1.1
+font_weight = 700
+peek = true
+scale = 1.3
 
 [widget.workspaces]
-active_pill_size = 1.5
+active_pill_size = 1.6500000000000001
 capsule_border = "secondary_container"
 capsule_border_width = 0.0
 capsule_fill = "shadow"
@@ -323,7 +376,12 @@ color = "#FF80F5"
 empty_color = "#FF80F5"
 focused_color = "#FF80F5"
 focused_output_only = true
+font_family = "DotMatrix Code SemiExpanded"
+font_scale = 0.9199999999999999
+font_weight = 700
 icon_color = "#FF80F5"
+inactive_pill_size = 2.25
 occupied_color = "#FF80F5"
+scale = 1.25
 style = "minimal"
 urgent_color = "#FF80F5"

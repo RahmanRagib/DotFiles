@@ -81,9 +81,9 @@ hl.env("HYPRCURSOR_SIZE", "20")
 hl.env("VK_DRIVER_FILES", "/usr/share/vulkan/icd.d/intel_icd.json")
 
 hl.on("hyprland.start", function()
-    hl.exec_cmd("hyprctl setcursor Afterglow-cursors 24")
-    hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-theme 'Afterglow-cursors'")
-    hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-size 24")
+     hl.exec_cmd("hyprctl setcursor Afterglow-cursors 20")
+     hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-theme 'Afterglow-cursors'")
+     hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-size 20")
 end)
 
 
@@ -115,13 +115,14 @@ end)
 hl.config({
     general = {
         gaps_in  = 3,--space between existing panes 
-        gaps_out = { top = 9, right = 7, bottom = 7, left = 7 },--space betwen space & panes
-        border_size = 1,
+        gaps_out = { top = 5, right = 7, bottom = 7, left = 7 },--space betwen space & panes
+        border_size = 3,
 
-          col = {
-        active_border   = { colors = { "rgba(ffffffcc)", "rgba(cc66bd55)" }, angle = 45 },
-        inactive_border = "rgba(ffffff22)",
-    },
+         col = {
+            active_border   = { colors = { "rgba(ff9ad8ee)", "rgba(9fc1ffee)" }, angle = 90 },
+            inactive_border = "rgba(92759f55)", -- muted mauve
+        },
+
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
         resize_on_border = false,
 
@@ -132,7 +133,7 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 8, -- From Umbriel: appearance.corner_radius = 5
+        rounding       = 0, -- From Umbriel: appearance.corner_radius = 5
         rounding_power = 2,
         glow = {
         enabled      = true,
@@ -154,9 +155,9 @@ hl.config({
 
         blur = {
             enabled   = true,
-            size      = 8, -- From Umbriel: appearance.blur.radius = 8
+            size      = 10, -- From Umbriel: appearance.blur.radius = 8
             passes    = 2,
-            vibrancy  = 0.1696,
+            vibrancy  = 0.15,
             
         },
     },
@@ -174,7 +175,7 @@ hl.config({
             render_titles = true,
 
             height = 40,
-            font_family = "JetBrainsMono NF",
+            font_family = "Mononoki Nerd Font Mono",
             font_size = 18,
             font_weight_active = "bold",
             font_weight_inactive = "normal",
@@ -216,25 +217,34 @@ hl.curve("quick",          { type = "bezier", points = { {0.15, 0},    {0.1, 1} 
 
 -- Default springs
 hl.curve("easy",           { type = "spring", mass = 1, stiffness = 238.1191, damping = 24.21279333 })
-hl.curve("gentle", { type = "spring", mass = 3, stiffness = 140, damping = 25 })
+hl.curve("gentle",         { type = "spring", mass = 3, stiffness = 140, damping = 25 })
 --animations
-hl.animation({ leaf = "global",        enabled = true,  speed = 10,   bezier = "default" })
-hl.animation({ leaf = "border",        enabled = true,  speed = 3.6, bezier = "easeOutQuint" })
-hl.animation({ leaf = "windows",       enabled = true,  speed = 4.8, spring = "easy" })
-hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 3.6, bezier = "easeOutQuint", style = "slidefadevert" })
-hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 3.6, bezier = "almostLinear", style = "slidefadevert" })
-hl.animation({ leaf = "windowsMove",   enabled = true,  speed = 2.4, bezier = "almostLinear" })
-hl.animation({ leaf = "fadeIn",        enabled = true,  speed = 2.8, bezier = "almostLinear" })
-hl.animation({ leaf = "fadeOut",       enabled = true,  speed = 2.4, bezier = "almostLinear" })
-hl.animation({ leaf = "fade",          enabled = true,  speed = 3, bezier = "quick" })
-hl.animation({ leaf = "layers",        enabled = true,  speed = 3.8, bezier = "easeOutQuint" })
-hl.animation({ leaf = "layersIn",      enabled = true,  speed = 4,    bezier = "linear", style = "slidefade" })
-hl.animation({ leaf = "layersOut",     enabled = true,  speed = 4,  bezier = "linear",       style = "slidefade" })
-hl.animation({ leaf = "fadeLayersIn",  enabled = true,  speed = 2.4, bezier = "almostLinear" })
-hl.animation({ leaf = "fadeLayersOut", enabled = true,  speed = 2.4, bezier = "almostLinear" })
-hl.animation({ leaf = "workspaces",    enabled = true, speed = 2.6, bezier = "almostLinear", style = "slidefade 20%" })
-hl.animation({ leaf = "workspacesIn",  enabled = true, speed = 2.6, bezier = "almostLinear", style = "slidefade 20%" })
-hl.animation({ leaf = "workspacesOut", enabled = true, speed = 2.6, bezier = "almostLinear", style = "slidefade 20%" })
+
+hl.animation({ leaf = "monitorAdded", enabled = true, speed = 6, bezier = "easeOutQuint" })
+
+hl.animation({ leaf = "global",        enabled = true,  speed = 8,  bezier = "easeInOutCubic" })
+hl.animation({ leaf = "border",        enabled = true,  speed = 2, bezier = "easeOutQuint" })
+
+hl.animation({ leaf = "windows",       enabled = true,  speed = 3.5, spring = "gentle", style = "gnomed" })
+hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 3.5, bezier = "easeInOutCubic", style = "gnomed" })
+hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 3.5, bezier = "easeInOutCubic", style = "gnomed" })
+hl.animation({ leaf = "windowsMove",   enabled = true,  speed = 3.5, bezier = "easeInOutCubic", style = "gnomed" })
+
+hl.animation({ leaf = "fade",          enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
+hl.animation({ leaf = "fadeIn",        enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
+hl.animation({ leaf = "fadeOut",       enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
+
+hl.animation({ leaf = "fadeLayersIn",  enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
+hl.animation({ leaf = "fadeLayersOut", enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
+
+hl.animation({ leaf = "layers",        enabled = true,  speed = 3.5, bezier = "easeInOutCubic",  style = "slidefade" })
+hl.animation({ leaf = "layersIn",      enabled = true,  speed = 3.5,    bezier = "easeInOutCubic", style = "slidefade" })
+hl.animation({ leaf = "layersOut",     enabled = true,  speed = 3.5,  bezier = "easeInOutCubic",       style = "slidefade" })
+
+hl.animation({ leaf = "workspaces",    enabled = true, speed = 3.5, bezier = "easeInOutCubic", style = "slidefade" })
+hl.animation({ leaf = "workspacesIn",  enabled = true, speed = 3.5, bezier = "easeInOutCubic", style = "slidefade 20%" })
+hl.animation({ leaf = "workspacesOut", enabled = true, speed = 3.5, bezier = "easeInOutCubic", style = "slidefade 20%" })
+
 hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "quick" })
 
 -- Ref https://wiki.hypr.land/configuring/core/rules/workspace-rules/
@@ -291,6 +301,7 @@ hl.config({
         background_color = 0x000000,      -- solid colour while the shell loads
         animate_manual_resizes = true,
         animate_mouse_windowdragging = true,
+        vrr = 1,
     },
 })
 
