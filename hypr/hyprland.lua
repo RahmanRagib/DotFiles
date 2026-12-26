@@ -115,12 +115,12 @@ end)
 hl.config({
     general = {
         gaps_in  = 3,--space between existing panes 
-        gaps_out = { top = 5, right = 7, bottom = 7, left = 7 },--space betwen space & panes
+        gaps_out = { top = 7, right = 7, bottom = 7, left = 7 },--space betwen space & panes
         border_size = 3,
 
          col = {
-            active_border   = { colors = { "rgba(ff9ad8ee)", "rgba(9fc1ffee)" }, angle = 90 },
-            inactive_border = "rgba(92759f55)", -- muted mauve
+            active_border   = { colors = { "rgba(e0115fff)", "rgba(d93280ff)" }, angle = 90 },
+            inactive_border = "rgba(9b4264ff)", 
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -175,7 +175,7 @@ hl.config({
             render_titles = true,
 
             height = 40,
-            font_family = "Mononoki Nerd Font Mono",
+            font_family = "JetBrainsNerd NFM",
             font_size = 18,
             font_weight_active = "bold",
             font_weight_inactive = "normal",
@@ -220,32 +220,32 @@ hl.curve("easy",           { type = "spring", mass = 1, stiffness = 238.1191, da
 hl.curve("gentle",         { type = "spring", mass = 3, stiffness = 140, damping = 25 })
 --animations
 
-hl.animation({ leaf = "monitorAdded", enabled = true, speed = 6, bezier = "easeOutQuint" })
+hl.animation({ leaf = "monitorAdded", enabled = true, speed = 3, bezier = "easeOutQuint"})
 
 hl.animation({ leaf = "global",        enabled = true,  speed = 8,  bezier = "easeInOutCubic" })
-hl.animation({ leaf = "border",        enabled = true,  speed = 2, bezier = "easeOutQuint" })
+hl.animation({ leaf = "border",        enabled = true,  speed = 3, bezier = "easeOutQuint" })
 
-hl.animation({ leaf = "windows",       enabled = true,  speed = 3.5, spring = "gentle", style = "gnomed" })
-hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 3.5, bezier = "easeInOutCubic", style = "gnomed" })
-hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 3.5, bezier = "easeInOutCubic", style = "gnomed" })
-hl.animation({ leaf = "windowsMove",   enabled = true,  speed = 3.5, bezier = "easeInOutCubic", style = "gnomed" })
+hl.animation({ leaf = "windows",       enabled = true,  speed = 3, spring = "gentle", style = "gnomed" })
+hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 3, bezier = "easeInOutCubic", style = "gnomed" })
+hl.animation({ leaf = "windowsOut",    enabled = true,  speed = 3, bezier = "easeInOutCubic", style = "gnomed" })
+hl.animation({ leaf = "windowsMove",   enabled = true,  speed = 3, bezier = "easeInOutCubic", style = "gnomed" })
 
-hl.animation({ leaf = "fade",          enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
-hl.animation({ leaf = "fadeIn",        enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
-hl.animation({ leaf = "fadeOut",       enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
+hl.animation({ leaf = "fade",          enabled = true,  speed = 3, bezier = "easeInOutCubic" })
+hl.animation({ leaf = "fadeIn",        enabled = true,  speed = 3, bezier = "easeInOutCubic" })
+hl.animation({ leaf = "fadeOut",       enabled = true,  speed = 3, bezier = "easeInOutCubic" })
 
-hl.animation({ leaf = "fadeLayersIn",  enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
-hl.animation({ leaf = "fadeLayersOut", enabled = true,  speed = 3.5, bezier = "easeInOutCubic" })
+hl.animation({ leaf = "fadeLayersIn",  enabled = true,  speed = 3, bezier = "easeInOutCubic" })
+hl.animation({ leaf = "fadeLayersOut", enabled = true,  speed = 3, bezier = "easeInOutCubic" })
 
-hl.animation({ leaf = "layers",        enabled = true,  speed = 3.5, bezier = "easeInOutCubic",  style = "slidefade" })
-hl.animation({ leaf = "layersIn",      enabled = true,  speed = 3.5,    bezier = "easeInOutCubic", style = "slidefade" })
-hl.animation({ leaf = "layersOut",     enabled = true,  speed = 3.5,  bezier = "easeInOutCubic",       style = "slidefade" })
+hl.animation({ leaf = "layers",        enabled = true,  speed = 3, bezier = "easeInOutCubic",  style = "slidefade" })
+hl.animation({ leaf = "layersIn",      enabled = true,  speed = 3,    bezier = "easeInOutCubic", style = "slidefade" })
+hl.animation({ leaf = "layersOut",     enabled = true,  speed = 3,  bezier = "easeInOutCubic",       style = "slidefade" })
 
-hl.animation({ leaf = "workspaces",    enabled = true, speed = 3.5, bezier = "easeInOutCubic", style = "slidefade" })
-hl.animation({ leaf = "workspacesIn",  enabled = true, speed = 3.5, bezier = "easeInOutCubic", style = "slidefade 20%" })
-hl.animation({ leaf = "workspacesOut", enabled = true, speed = 3.5, bezier = "easeInOutCubic", style = "slidefade 20%" })
+hl.animation({ leaf = "workspaces",    enabled = true, speed = 3, bezier = "easeInOutCubic", style = "slidefade" })
+hl.animation({ leaf = "workspacesIn",  enabled = true, speed = 3, bezier = "easeInOutCubic", style = "slidefade" })
+hl.animation({ leaf = "workspacesOut", enabled = true, speed = 3, bezier = "easeInOutCubic", style = "slidefade" })
 
-hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "quick" })
+hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 4,    bezier = "quick" })
 
 -- Ref https://wiki.hypr.land/configuring/core/rules/workspace-rules/
 -- "Smart gaps" / "No gaps when only"
@@ -372,8 +372,9 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + D",      hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + Q",      hl.dsp.window.close())
-hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch exit"))
-hl.bind(mainMod .. " + E",      hl.dsp.exec_cmd(fileManager)) -- Hyprland extra, not bound in Umbriel
+hl.bind(mainMod .. " + ESCAPE", hl.dsp.exec_cmd("noctalia msg panel-toggle session"))
+hl.bind(mainMod .. " + E",      hl.dsp.exec_cmd(fileManager))
+hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center"))
 
 -- Media, volume and brightness keys routed through Noctalia so its OSDs show.
 -- (Umbriel: allow_when_locked = true -> locked = true)
@@ -428,7 +429,7 @@ hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(),   { mouse = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 hl.bind("Print", hl.dsp.exec_cmd("noctalia msg screenshot-region"), { repeating = false })
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("noctalia msg screenshot-region --annotate"), { repeating = false })
+hl.bind(mainMod .. " + X", hl.dsp.exec_cmd("noctalia msg screenshot-region"), { repeating = false })
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd("noctalia msg session lock"), { repeating = false })
 
 --------------------------------
@@ -505,12 +506,12 @@ hl.window_rule({
 hl.window_rule({
     name = "terminal-border-active",
     match = { class = "^(com\\.mitchellh\\.ghostty|kitty|Alacritty|foot|org\\.wezfurlong\\.wezterm|konsole|org\\.gnome\\.Terminal|xterm|URxvt|hyprpolkitagent)$", focus = true },
-    border_color = "rgba(cc66bdee)",
+    border_color = "rgba(e0115fff)",
 })
 --terminal + hyprpolkitagent border pane color(inactive pane)
 -- Noctalia palette: secondary_container = #4e166a (alpha aa kept from previous border style)
 hl.window_rule({
     name = "terminal-border-inactive",
     match = { class = "^(com\\.mitchellh\\.ghostty|kitty|Alacritty|foot|org\\.wezfurlong\\.wezterm|konsole|org\\.gnome\\.Terminal|xterm|URxvt|hyprpolkitagent)$", focus = false },
-    border_color = "rgba(4e166aaa)",
+    border_color = "rgba(9b4264ff)",
 })
