@@ -9,7 +9,7 @@ format = """
 $git_branch$git_commit$git_state$git_status\
 $kubernetes$docker_context$package$golang$java$lua$nodejs$php$python$ruby$rust$terraform\
 $aws$gcloud$azure\
-$cmd_duration$status$time
+$cmd_duration$status$username$time
 [ ](muted)$character"""
 
 # ───────────── Palettes ─────────────
@@ -99,6 +99,12 @@ style = "muted"
 [cmd_duration]
 format = '[󰔛 $duration]($style) '
 style = "lang"
+
+[username]
+show_always = true
+style_user = "bold cup"
+style_root = "bold red"
+format = '[$user]($style)'
 
 [git_branch]
 symbol = "\uf418"

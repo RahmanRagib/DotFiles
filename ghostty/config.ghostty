@@ -54,7 +54,7 @@
 # Default monospace font (Space Mono Nerd Font, installed in ~/.local/share/fonts)
 
 
-font-family = DotMatrix Code
+font-family = JetBrainsMono NFM
 theme = Dracula+ High Contrast
 font-size = 12
 background-opacity = 0.7
