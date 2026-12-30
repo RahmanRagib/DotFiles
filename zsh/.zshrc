@@ -54,16 +54,6 @@ elif [[ -r $PLUGIN_DIR/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh ]]; t
   source $PLUGIN_DIR/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 fi
 
-# ------------------------------------------------------------------- prompt --
-setopt PROMPT_SUBST
-autoload -Uz vcs_info
-zstyle ':vcs_info:git:*' formats ' %F{magenta}git:(%b)%f'
-zstyle ':vcs_info:git:*' actionformats ' %F{magenta}git:(%b|%a)%f'
-precmd() { vcs_info }
-
-PROMPT='%F{green}%n@%m%f %F{blue}%~%f${vcs_info_msg_0_}
-%(?.%F{green}.%F{red})%#%f '
-
 # ------------------------------------------------------------------ aliases --
 alias ls='ls --color=auto'
 alias ll='ls -lh'
@@ -86,4 +76,4 @@ export VISUAL=${VISUAL:-ox}
 # ----------------------------------------------------------------- starship --
 eval "$(starship init zsh)"
 
-. "$HOME/.local/share/../bin/env"
+eval $(thefuck --alias)

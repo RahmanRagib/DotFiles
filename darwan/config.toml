@@ -1,8 +1,32 @@
 [sddm]
-theme = "material-you"
+theme = "clockwork/neo-orbital"
 
 [themes.material-you]
-font_text = "JetBrainsMono NF"
-font_clock = "Pixelon"
+font_text = "JetBrains Mono NFM"
+font_clock = "JetBrains Mono NFM"
 variant = "dark"
-text_color = "#f7d6ff"
+text_color = "#e362ff"
+motion_speed = 1.25
+motion_curve = "smooth"
+color_scheme = "scheme-content"
+color_contrast = -0.75
+
+[themes.nothing]
+variant = "dark"
+
+[themes."clockwork/neo-orbital"]
+variant = "dark"
+colorGreen = "#ff7cfa"
+colorLavender = "#e70eac"
+accent = "#f6b5ff"
+motion_speed = 1.25
+background_dim = 13
+reduce_motion = true
+motion_curve = "smooth"
+
+[lock]
+theme = "clockwork/neo-orbital"
+
+[clock]
+format = "12h"
+show_ampm = false

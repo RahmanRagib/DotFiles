@@ -38,7 +38,7 @@ hl.monitor({
 ---------------------
 
 -- Set programs that you use (same as Umbriel)
-local terminal = "ghostty"
+local terminal = "kitty"
 local fileManager = "luciole"
 local menu        = "noctalia msg panel-toggle launcher"
 
@@ -220,10 +220,10 @@ hl.curve("easy",           { type = "spring", mass = 1, stiffness = 238.1191, da
 hl.curve("gentle",         { type = "spring", mass = 3, stiffness = 140, damping = 25 })
 --animations
 
-hl.animation({ leaf = "monitorAdded", enabled = true, speed = 3, bezier = "easeOutQuint"})
+hl.animation({ leaf = "monitorAdded", enabled = true, speed = 3, bezier = "easeInOutCubic"})
 
-hl.animation({ leaf = "global",        enabled = true,  speed = 8,  bezier = "easeInOutCubic" })
-hl.animation({ leaf = "border",        enabled = true,  speed = 3, bezier = "easeOutQuint" })
+hl.animation({ leaf = "global",        enabled = true,  speed = 6,  bezier = "easeInOutCubic" })
+hl.animation({ leaf = "border",        enabled = true,  speed = 3, bezier = "easeInOutCubic" })
 
 hl.animation({ leaf = "windows",       enabled = true,  speed = 3, spring = "gentle", style = "gnomed" })
 hl.animation({ leaf = "windowsIn",     enabled = true,  speed = 3, bezier = "easeInOutCubic", style = "gnomed" })
@@ -446,6 +446,12 @@ local suppressMaximizeRule = hl.window_rule({
     match = { class = ".*" },
 
     suppress_event = "maximize",
+})
+
+hl.window_rule({
+    name = "maximize-onlyoffice",
+    match = { class = "(?i)onlyoffice" },
+    maximize = true,
 })
 -- suppressMaximizeRule:set_enabled(false)
 

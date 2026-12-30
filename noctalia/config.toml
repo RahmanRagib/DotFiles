@@ -2,21 +2,25 @@
 font_scale = 0.8000000044703484
 ui_scale = 1.250000011175871
 
+[audio]
+colorize_icons = true
+spectrum_frame_rate = 144
+
 [bar]
 order = [ "main" ]
 
     [bar.main]
-    background_opacity = 0.6999999843537807
+    background_opacity = 0.4999999888241291
     border = "primary_container"
-    border_width = 2.5
+    border_width = 2.0
     capsule = true
     capsule_border = "#ffffff40"
     capsule_border_width = 0.0
     capsule_fill = "on_primary"
     capsule_foreground = "on_secondary"
     capsule_opacity = 0.0
-    capsule_padding = 8
-    capsule_thickness = 0.7899999860674143
+    capsule_padding = 5.0
+    capsule_thickness = 0.8499999847263098
     center = [ "workspaces" ]
     color = "on_surface_variant"
     compositor_blur = true
@@ -31,16 +35,16 @@ order = [ "main" ]
     icon_color = "error"
     margin_edge = 6
     margin_ends = 8
-    padding = 13
+    padding = 10
     position = "top"
     radius = 6
-    radius_bottom_right = 5
+    radius_bottom_right = 6
     reserve_space = true
     scale = 1.0000000074505806
     shadow = true
     show_tooltip = false
     start = [ "clock", "media" ]
-    thickness = 35
+    thickness = 40
     widget_spacing = 5
 
         [bar.main.dead_zone]
@@ -75,15 +79,23 @@ widget_order = []
     major_interval = 4
     visible = true
 
+    [desktop_widgets.widget]
+
 [dock]
+auto_hide_reveal_delay_ms = 50
 concave_edge_corners = false
 icon_size = 26
 launcher_icon = "ghost-2-filled"
 launcher_position = "start"
+position = "left"
 radius = 12
+smart_auto_hide = true
 
 [location]
 auto_locate = true
+
+[lockscreen]
+edge_smoothness = 0.5999999865889549
 
 [lockscreen_widgets]
 enabled = false
@@ -127,16 +139,25 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
 [osd]
 scale = 1.1000000089406967
 
+[plugins]
+enabled = [ "noctalia/wallpaper_depth" ]
+
 [shell]
+button_borders = true
 corner_radius_scale = 0.9000000134110451
 font_family = "JetBrainsMono NFM"
 settings_window_translucent = true
 
     [shell.animation]
-    speed = 0.6000000089406967
+    speed = 0.6500000096857548
 
     [shell.greeter_sync]
     auto_sync = true
+
+    [shell.launcher]
+    app_grid = true
+    default_view = "all"
+    width = 850
 
     [shell.panel]
     borders = false
@@ -186,12 +207,17 @@ settings_window_translucent = true
         variant = "destructive"
 
     [shell.shadow]
-    alpha = 0.75
+    alpha = 0.9999999776482582
+
+    [shell.window_switcher]
+    colorize_icons = true
+    style = "icons"
 
 [theme]
 builtin = "Noctalia"
 community_palette = "Oxocarbon"
 custom_palette = "Hush"
+pure_black_dark = true
 source = "custom"
 wallpaper_scheme = "vibrant"
 
@@ -200,13 +226,13 @@ directory = "/home/rahmanragib/Wallpaper"
 transition_duration = 2100
 
     [wallpaper.default]
-    path = "/home/rahmanragib/Wallpaper/ALLqk82.png"
+    path = "/home/rahmanragib/Pictures/Wallpapers/catpuccin.jpg"
 
     [wallpaper.last]
-    path = "/home/rahmanragib/Wallpaper/ALLqk82.png"
+    path = "/home/rahmanragib/Pictures/Wallpapers/catpuccin.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/rahmanragib/Wallpaper/ALLqk82.png"
+    path = "/home/rahmanragib/Pictures/Wallpapers/catpuccin.jpg"
 
 [widget.battery]
 capsule = false
@@ -400,5 +426,5 @@ inactive_pill_size = 1.5
 occupied_color = "primary"
 scale = 1.25
 separator_color = "surface"
-style = "minimal"
+style = "regular"
 urgent_color = "on_secondary_container"
