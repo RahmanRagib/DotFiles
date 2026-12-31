@@ -37,8 +37,8 @@ order = [ "main" ]
     margin_ends = 8
     padding = 10
     position = "top"
-    radius = 6
-    radius_bottom_right = 6
+    radius = 2
+    radius_bottom_right = 2
     reserve_space = true
     scale = 1.0000000074505806
     shadow = true
@@ -136,7 +136,11 @@ widget_order = [ "lockscreen-login-box@eDP-1" ]
         show_unlock_hint = true
         show_weather = true
 
+[notification]
+border_color = "tertiary_container"
+
 [osd]
+border_color = "tertiary_container"
 scale = 1.1000000089406967
 
 [plugins]
@@ -144,7 +148,7 @@ enabled = [ "noctalia/wallpaper_depth" ]
 
 [shell]
 button_borders = true
-corner_radius_scale = 0.9000000134110451
+corner_radius_scale = 0.20000000298023224
 font_family = "JetBrainsMono NFM"
 settings_window_translucent = true
 
@@ -160,7 +164,8 @@ settings_window_translucent = true
     width = 850
 
     [shell.panel]
-    borders = false
+    border_color = "tertiary_container"
+    borders = true
     control_center_placement = "floating"
     control_center_position = "center"
     session_placement = "floating"
@@ -413,9 +418,9 @@ capsule_fill = "shadow"
 capsule_foreground = "#80F1FF"
 capsule_opacity = 0.0
 capsule_padding = 4
-capsule_radius = 3
+capsule_radius = 1
 color = "#FF80F5"
-empty_color = "hover"
+empty_color = "surface_container_highest"
 focused_color = "error"
 focused_output_only = true
 font_family = "JetBrainsMono NFM"
@@ -427,4 +432,4 @@ occupied_color = "primary"
 scale = 1.25
 separator_color = "surface"
 style = "regular"
-urgent_color = "on_secondary_container"
+urgent_color = "error"

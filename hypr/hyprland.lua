@@ -71,9 +71,9 @@ end)
 
 -- See https://wiki.hypr.land/configuring/core/environment-variables/
 
-hl.env("XCURSOR_THEME", "Afterglow-cursors")
+hl.env("XCURSOR_THEME", "Vision-White")
 hl.env("XCURSOR_SIZE", "20")
-hl.env("HYPRCURSOR_THEME", "Afterglow-cursors")
+hl.env("HYPRCURSOR_THEME", "Vision-White")
 hl.env("HYPRCURSOR_SIZE", "20")
 
 -- Hybrid GPU: keep Vulkan on the Intel iGPU so apps don't wake the RTX 4050
@@ -81,8 +81,8 @@ hl.env("HYPRCURSOR_SIZE", "20")
 hl.env("VK_DRIVER_FILES", "/usr/share/vulkan/icd.d/intel_icd.json")
 
 hl.on("hyprland.start", function()
-     hl.exec_cmd("hyprctl setcursor Afterglow-cursors 20")
-     hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-theme 'Afterglow-cursors'")
+     hl.exec_cmd("hyprctl setcursor Vision-White 20")
+     hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-theme 'Vision-White'")
      hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-size 20")
 end)
 
@@ -115,8 +115,8 @@ end)
 hl.config({
     general = {
         gaps_in  = 3,--space between existing panes 
-        gaps_out = { top = 7, right = 7, bottom = 7, left = 7 },--space betwen space & panes
-        border_size = 3,
+        gaps_out = { top = 6, right = 8, bottom = 6, left = 8 },--space betwen space & panes
+        border_size = 4,
 
          col = {
             active_border   = { colors = { "rgba(e0115fff)", "rgba(d93280ff)" }, angle = 90 },

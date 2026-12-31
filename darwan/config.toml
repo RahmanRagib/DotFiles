@@ -1,9 +1,9 @@
 [sddm]
-theme = "clockwork/neo-orbital"
+theme = "material-you"
 
 [themes.material-you]
-font_text = "JetBrains Mono NFM"
-font_clock = "JetBrains Mono NFM"
+font_text = "Adwaita Mono"
+font_clock = "Minecraft"
 variant = "dark"
 text_color = "#e362ff"
 motion_speed = 1.25
@@ -25,7 +25,7 @@ reduce_motion = true
 motion_curve = "smooth"
 
 [lock]
-theme = "clockwork/neo-orbital"
+theme = "material-you"
 
 [clock]
 format = "12h"
